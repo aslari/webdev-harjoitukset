@@ -7,10 +7,14 @@ def translating(word):
     check = word.lower()    ## lower.() = case insensitive
     translationjson = {}
     try:
-        with open("dictionary.json", "r") as file:
+        ## en saanut json-tiedostoa avautumaan jos se ei oo linkattu koko polkuna mun koneelta ?! >:(
+        ## joten en tiedä pystyykö tätä testaamaan helposti
+        ## tää ei siis toiminu:
+        ## with open("https://users.metropolia.fi/~aslari/webdev-teht/python_flask/dictionary.json", "r") as file:
+        with open("/Users/asla/Library/CloudStorage/OneDrive-MetropoliaAmmattikorkeakouluOy/webdev/webdev-harjoitukset/python_flask/teht2/dictionary.json", "r") as file:
             data = json.load(file)
-            print(data)
             if check in data:
+                print("sana löydetty!")
                 translated = data[check]
                 translationjson = {"English": word, "Finnish": data[check]}
                 return translationjson, translated

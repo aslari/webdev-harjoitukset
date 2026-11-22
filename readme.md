@@ -57,7 +57,7 @@ tehdyt tehtävät:
 
 ### Python-flask
 
-[linkki python-flask -kansioon](https://users.metropolia.fi/~aslari/webdev-teht/python-flask)
+[linkki python-flask -kansioon](https://users.metropolia.fi/~aslari/webdev-teht/python_flask)
 
 tehdyt tehtävät:
 - teht 1: 4p done
