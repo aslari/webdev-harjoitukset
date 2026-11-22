@@ -54,3 +54,29 @@ tehdyt tehtävät:
 - teht 11: 6p
 
 **yht 14p**
+
+### Python-flask
+
+[linkki python-flask -kansioon](https://users.metropolia.fi/~aslari/webdev-teht/python-flask)
+
+tehdyt tehtävät:
+- teht 1: 4p done
+- teht 2: 10p done
+- teht 3: 6p
+
+**yht 14p**
+
+### JS moduuli 5: AJAX
+
+[linkki js-ajax -kansioon](https://users.metropolia.fi/~aslari/webdev-teht/javascript_5)
+
+tehdyt tehtävät:
+- teht 1: 2p
+- teht 2: 3p
+- teht 3: 7p
+- teht 4: 2p
+- teht 5: 2p
+- teht 6: 4p
+- teht 7: 16p
+
+**yht p**
