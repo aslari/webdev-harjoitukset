@@ -71,12 +71,12 @@ tehdyt tehtävät:
 [linkki js-ajax -kansioon](https://users.metropolia.fi/~aslari/webdev-teht/javascript_5)
 
 tehdyt tehtävät:
-- teht 1: 2p
-- teht 2: 3p
+- teht 1: 2p done
+- teht 2: 3p done
 - teht 3: 7p
 - teht 4: 2p
-- teht 5: 2p
-- teht 6: 4p
+- teht 5: 2p done
+- teht 6: 4p done, mutta en saanu fetchia toimimaan koska  Cross-Origin Request Blocked :(
 - teht 7: 16p
 
-**yht p**
+**yht 11p ???**

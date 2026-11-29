@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <script src="teht3.js" defer></script>
+    <link rel="stylesheet" href="teht3.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ajax teht 3</title>
+</head>
+<body>
+    <h1>3. Kehitä sovellusta vielä pidemmälle. Tulosta verkkosivulle seuraavat tiedot kaikista hakutuloksen sarjoista.</h1>
+    <p><ul>
+        <li>Vaaditut tiedot: nimi, linkki lisätietoihin (url), keskikokoinen kuva (medium) ja tiivistelmä (summary).</li>
+        <li>Näytä nimi h2-elementissä.</li>
+        <li>Näytä linkki a-elementissä. Lisää linkkiin myös attribuutti target="_blank", jotta linkki avautuu uuteen välilehteen.</li>
+        <li>Näytä keskikokoinen kuva elementillä img src="" alt="". Aseta keskikokoisen kuvan osoite src-attribuuttiin ja name-ominaisuuden arvo alt-attribuuttiin.</li>
+        <li>Joillakin TV-sarjoilla ei ole kuvaa. Silloin image-ominaisuuden arvo on null, ja medium-ominaisuuden lukeminen aiheuttaa virheen. Voit korjata virheen käyttämällä image-ominaisuuden perässä ?.-operaattoria. Esimerkki: tvShow.show.image?.medium;. Tätä kutsutaan nimellä valinnainen ketjutus (optional chaining).</li>
+        <li>Näytä tiivistelmä div-elementissä (ei p-elementissä). Tiivistelmä on nimittäin jo valmiiksi p-elementin sisällä, eikä HTML-koodi ole validia, jos p-elementti on toisen p-elementin sisällä.</li>
+        <li>Kokoa kunkin sarjan elementit omaan article-elementtiinsä ja lisää article-elementit HTML-dokumenttiin.</li>
+        <li>Lisää HTML-dokumenttiin div id="results"-elementti, johon lisäät article-elementit.</li>
+        <li>Tyhjennä vanhat tulokset komennolla innerHTML = '' ennen kuin lisäät uudet tulokset.</li>
+    </ul></p>
+    <form action="https://api.tvmaze.com/search/shows">
+        <input id="haku" name="q" type="text" />
+        <input type="submit" value="etsi tv-sarja" />
+    </form>
+    <div id="results">
+        <article>
+            <h1>Sarjan tiedot</h1>
+            <h2 class="nimi"></h2>
+            <a href="" target="_blank"></a>
+            <img src="" alt="">
+            <div class="tiivistelma"></div>
+        </article>
+    </div>
+</body>
+</html>

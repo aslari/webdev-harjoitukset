@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <script src="teht2.js" defer></script>
+    <link rel="stylesheet" href="teht2.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ajax teht 2</title>
+</head>
+<body>
+    <h1>2. Kehitä sovellusta eteenpäin.</h1>
+    <p>Lisää JavaScript-koodi, joka lukee lomakkeeseen syötetyn arvon ja lähettää fetch-funktiolla pyynnön osoitteeseen https://api.tvmaze.com/search/shows?q=${value_from_input}. Tulosta hakutulos konsoliin. (3p)</p>
+    <form action="https://api.tvmaze.com/search/shows">
+        <input id="haku" name="q" type="text" />
+        <input type="submit" value="etsi tv-sarja" />
+    </form>
+</body>
+</html>

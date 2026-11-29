@@ -45,7 +45,7 @@ function timedAction() {
     }
 }
 
-function checkGameOver {
+function checkGameOver() {
     let paras = document.getElementsByClassName("div-green");
     for (let para of paras) {
         paraBottom = document.documentElement.offsetHeight;
